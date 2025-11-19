@@ -1,0 +1,8 @@
+# Index: web/src/pages/dataset/dataset-setting/tag-table/rename-dialog
+
+**Path**: `web/src/pages/dataset/dataset-setting/tag-table/rename-dialog`
+
+## Files
+
+- [index.tsx](./index.tsx_docs.md)
+- [rename-form.tsx](./rename-form.tsx_docs.md)

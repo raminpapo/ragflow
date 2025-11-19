@@ -1,0 +1,17 @@
+# Keywords: index.tsx
+
+**Source**: `web/src/pages/agent/form/tool-form/index.tsx`
+
+**Total Keywords**: 5
+
+## Keyword Index
+
+### Export
+
+- **`memo`**: Export defined in [index.tsx](./index.tsx_docs.md)
+
+### Function/Variable
+
+- **`EmptyContent`**: Function/Variable defined in [index.tsx](./index.tsx_docs.md)
+- **`ToolForm`**: Function/Variable defined in [index.tsx](./index.tsx_docs.md)
+- **`clickedToolId`**: Function/Variable defined in [index.tsx](./index.tsx_docs.md)

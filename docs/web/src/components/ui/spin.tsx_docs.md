@@ -1,0 +1,112 @@
+# Documentation: spin.tsx
+
+**Path**: `web/src/components/ui/spin.tsx`  
+**Lines**: 59  
+**Size**: 1279 bytes  
+**Type**: .tsx  
+
+## File Metadata
+
+- **Created/Modified**: 2025-11-19T02:13:25
+- **Permissions**: 644
+
+## Original Source Code
+
+```tsx
+import { cn } from '@/lib/utils';
+import React from 'react';
+
+interface SpinProps {
+  spinning?: boolean;
+  size?: 'small' | 'default' | 'large';
+  className?: string;
+  children?: React.ReactNode;
+}
+
+const sizeClasses = {
+  small: 'w-4 h-4',
+  default: 'w-6 h-6',
+  large: 'w-8 h-8',
+};
+
+const minSizeClasses = {
+  small: 'min-w-4 min-h-4',
+  default: 'min-w-6 min-h-6',
+  large: 'min-w-8 min-h-8',
+};
+
+export const Spin: React.FC<SpinProps> = ({
+  spinning = true,
+  size = 'default',
+  className,
+  children,
+}) => {
+  return (
+    <div
+      className={cn(
+        'relative',
+        {
+          'after:content-[""] after:absolute after:inset-0 after:z-10 after:bg-text-primary/40 after:transition-all after:duration-300 h-full w-full':
+            spinning,
+        },
+        className,
+      )}
+    >
+      {spinning && (
+        <div
+          className={cn(
+            'absolute inset-0 z-10 flex items-center justify-center bg-text-primary/30',
+            minSizeClasses[size],
+          )}
+        >
+          <div
+            className={cn(
+              'rounded-full border-muted-foreground border-2 border-t-transparent animate-spin',
+              sizeClasses[size],
+            )}
+          ></div>
+        </div>
+      )}
+      {children}
+    </div>
+  );
+};
+
+```
+
+## Overview
+
+**Imports** (2 total):
+```typescript
+import { cn } from '@/lib/utils';
+import React from 'react';
+```
+
+**Interfaces** (1): SpinProps
+
+**React Components** (1): Spin
+
+**Functions/Constants** (3): sizeClasses, minSizeClasses, Spin
+
+
+## Detailed Component Walkthrough
+
+See source code for detailed component information.
+
+## Dependencies and Relationships
+
+**External Dependencies** (2): @/lib/utils, react
+
+**Related Files in `web/src/components/ui/`**: See folder index
+
+## Usage Examples
+
+No explicit usage examples found in code. Refer to tests or documentation.
+
+## Performance & Security Considerations
+
+No significant security or performance concerns detected through static analysis.
+
+## Testing
+
+**Test files**: Look for `test_spin.tsx`, `spin_test.tsx`

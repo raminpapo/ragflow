@@ -1,0 +1,10 @@
+# Index: web/src/pages/next-searches
+
+**Path**: `web/src/pages/next-searches`
+
+## Files
+
+- [hooks.ts](./hooks.ts_docs.md)
+- [index.tsx](./index.tsx_docs.md)
+- [search-card.tsx](./search-card.tsx_docs.md)
+- [search-dropdown.tsx](./search-dropdown.tsx_docs.md)

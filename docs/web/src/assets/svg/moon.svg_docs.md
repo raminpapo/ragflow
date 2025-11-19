@@ -1,0 +1,46 @@
+# Documentation: moon.svg
+
+**Path**: `web/src/assets/svg/moon.svg`  
+**Lines**: 5  
+**Size**: 552 bytes  
+**Type**: .svg  
+
+## File Metadata
+
+- **Created/Modified**: 2025-11-19T02:13:25
+- **Permissions**: 644
+
+## Original Source Code
+
+```svg
+<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path
+        d="M12.2815 8.68261C12.3175 8.56966 12.2062 8.46792 12.0932 8.50385C11.5907 8.66372 11.0554 8.74999 10.4999 8.74999C7.60042 8.74999 5.24992 6.39948 5.24992 3.49999C5.24992 2.94453 5.33618 2.40922 5.49604 1.90672C5.53198 1.79376 5.43023 1.68247 5.31728 1.71842C3.07937 2.43077 1.45825 4.52608 1.45825 7.00002C1.45825 10.0606 3.93934 12.5417 6.99992 12.5417C9.47388 12.5417 11.5692 10.9205 12.2815 8.68261Z"
+        fill="#4E5969" />
+</svg>
+```
+
+## Overview
+
+File with 5 lines and 552 bytes.
+
+## Detailed Component Walkthrough
+
+See source code for detailed component information.
+
+## Dependencies and Relationships
+
+
+**Related Files in `web/src/assets/svg/`**: See folder index
+
+## Usage Examples
+
+No explicit usage examples found in code. Refer to tests or documentation.
+
+## Performance & Security Considerations
+
+No significant security or performance concerns detected through static analysis.
+
+## Testing
+
+**Test files**: Look for `test_moon.svg`, `moon_test.svg`

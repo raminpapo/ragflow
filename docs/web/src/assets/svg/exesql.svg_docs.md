@@ -1,0 +1,47 @@
+# Documentation: exesql.svg
+
+**Path**: `web/src/assets/svg/exesql.svg`  
+**Lines**: 6  
+**Size**: 1411 bytes  
+**Type**: .svg  
+
+## File Metadata
+
+- **Created/Modified**: 2025-11-19T02:13:25
+- **Permissions**: 644
+
+## Original Source Code
+
+```svg
+<svg t="1723801679275" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="8163"
+    width="200" height="200">
+    <path
+        d="M510.118619 438.866285q135.419768 0 253.144089-24.575232t185.722196-72.573732l0 97.148964q0 39.422768-58.846161 73.149714t-159.995 53.43833-219.993125 19.711384-219.993125-19.711384-159.995-53.43833-58.846161-73.149714l0-97.148964q67.997875 47.9985 185.722196 72.573732t253.144089 24.575232zM510.118619 877.732571q135.419768 0 253.144089-24.575232t185.722196-72.573732l0 97.148964q0 39.422768-58.846161 73.149714t-159.995 53.43833-219.993125 19.711384-219.993125-19.711384-159.995-53.43833-58.846161-73.149714l0-97.148964q67.997875 47.9985 185.722196 72.573732t253.144089 24.575232zM510.118619 658.283429q135.419768 0 253.144089-24.575232t185.722196-72.573732l0 97.148964q0 39.422768-58.846161 73.149714t-159.995 53.43833-219.993125 19.711384-219.993125-19.711384-159.995-53.43833-58.846161-73.149714l0-97.148964q67.997875 47.9985 185.722196 72.573732t253.144089 24.575232zM510.118619 0.031999q118.844286 0 219.993125 19.711384t159.995 53.43833 58.846161 73.149714l0 73.149714q0 39.422768-58.846161 73.149714t-159.995 53.43833-219.993125 19.711384-219.993125-19.711384-159.995-53.43833-58.846161-73.149714l0-73.149714q0-39.422768 58.846161-73.149714t159.995-53.43833 219.993125-19.711384z"
+        p-id="8164" fill="#1296db"></path>
+</svg>
+```
+
+## Overview
+
+File with 6 lines and 1411 bytes.
+
+## Detailed Component Walkthrough
+
+See source code for detailed component information.
+
+## Dependencies and Relationships
+
+
+**Related Files in `web/src/assets/svg/`**: See folder index
+
+## Usage Examples
+
+No explicit usage examples found in code. Refer to tests or documentation.
+
+## Performance & Security Considerations
+
+No significant security or performance concerns detected through static analysis.
+
+## Testing
+
+**Test files**: Look for `test_exesql.svg`, `exesql_test.svg`

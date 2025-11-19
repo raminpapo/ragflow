@@ -1,0 +1,163 @@
+# Documentation: added-source-card.tsx
+
+**Path**: `web/src/pages/dataset/dataset-setting/components/added-source-card.tsx`  
+**Lines**: 98  
+**Size**: 3093 bytes  
+**Type**: .tsx  
+
+## File Metadata
+
+- **Created/Modified**: 2025-11-19T02:13:26
+- **Permissions**: 644
+
+## Original Source Code
+
+```tsx
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { cn } from '@/lib/utils';
+import {
+  IDataSorceInfo,
+  IDataSourceBase,
+} from '@/pages/user-setting/data-source/interface';
+import { Check } from 'lucide-react';
+import { useMemo } from 'react';
+
+export type IAddedSourceCardProps = IDataSorceInfo & {
+  filterString: string;
+  list: IDataSourceBase[];
+  selectedList: IDataSourceBase[];
+  setSelectedList: (list: IDataSourceBase[]) => void;
+};
+export const AddedSourceCard = (props: IAddedSourceCardProps) => {
+  const {
+    list: originList,
+    name,
+    icon,
+    filterString,
+    selectedList,
+    setSelectedList,
+  } = props;
+
+  const list = useMemo(() => {
+    return originList.map((item) => {
+      const checked = selectedList?.some((i) => i.id === item.id) || false;
+      return {
+        ...item,
+        checked: checked,
+      };
+    });
+  }, [originList, selectedList]);
+
+  const filterList = useMemo(
+    () => list.filter((item) => item.name.indexOf(filterString) > -1),
+    [filterString, list],
+  );
+
+  // const { navigateToDataSourceDetail } = useNavigatePage();
+  // const toDetail = (id: string) => {
+  //   navigateToDataSourceDetail(id);
+  // };
+
+  const onCheck = (item: IDataSourceBase & { checked: boolean }) => {
+    if (item.checked) {
+      setSelectedList(selectedList.filter((i) => i.id !== item.id));
+    } else {
+      setSelectedList([...(selectedList || []), item]);
+    }
+  };
+  return (
+    <>
+      {filterList.length > 0 && (
+        <Card className="bg-transparent border border-border-button px-5 pt-[10px] pb-5 rounded-md">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 p-0 pb-3">
+            {/* <Users className="mr-2 h-5 w-5 text-[#1677ff]" /> */}
+            <CardTitle className="text-base flex gap-1 font-normal">
+              {icon}
+              {name}
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="p-2 flex flex-col gap-2">
+            {filterList.map((item) => (
+              <div
+                key={item.id}
+                className={cn(
+                  'flex flex-row items-center justify-between rounded-md bg-bg-card px-2 py-1 cursor-pointer',
+                  // { hidden: item.name.indexOf(filterString) <= -1 },
+                )}
+                onClick={() => {
+                  console.log('item--->', item);
+                  // toDetail(item.id);
+                  onCheck(item);
+                }}
+              >
+                <div className="text-sm text-text-secondary ">{item.name}</div>
+                <div className="text-sm text-text-secondary  flex gap-2">
+                  {item.checked && (
+                    <Check
+                      className="cursor-pointer"
+                      size={14}
+                      // onClick={() => {
+                      //   toDetail(item.id);
+                      // }}
+                    />
+                  )}
+                </div>
+              </div>
+            ))}
+          </CardContent>
+        </Card>
+      )}
+    </>
+  );
+};
+
+```
+
+## Overview
+
+**Imports** (5 total):
+```typescript
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { cn } from '@/lib/utils';
+import {
+import { Check } from 'lucide-react';
+import { useMemo } from 'react';
+```
+
+**Type Definitions** (1): IAddedSourceCardProps
+
+**Functions/Constants** (6): AddedSourceCard, list, checked, filterList, toDetail, onCheck
+
+
+## Detailed Component Walkthrough
+
+### `AddedSourceCard`
+**Type**: Function/Component
+**Parameters**: `props: IAddedSourceCardProps`
+
+### `toDetail`
+**Type**: Function/Component
+**Parameters**: `id: string`
+
+### `onCheck`
+**Type**: Function/Component
+**Parameters**: `item: IDataSourceBase & { checked: boolean }`
+
+
+## Dependencies and Relationships
+
+**External Dependencies** (4): @/components/ui/card, @/lib/utils, lucide-react, react
+
+**Related Files in `web/src/pages/dataset/dataset-setting/components/`**: See folder index
+
+## Usage Examples
+
+No explicit usage examples found in code. Refer to tests or documentation.
+
+## Performance & Security Considerations
+
+No significant security or performance concerns detected through static analysis.
+
+## Testing
+
+**Test files**: Look for `test_added-source-card.tsx`, `added-source-card_test.tsx`
