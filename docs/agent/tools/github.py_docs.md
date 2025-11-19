@@ -1,0 +1,184 @@
+# File Documentation: github.py
+
+## File Metadata
+- **Path**: `agent/tools/github.py`
+- **Type**: Python Source Code
+- **Size**: 3,930 bytes (3.84 KB)
+- **Lines**: 105
+- **Words**: 414
+- **Characters**: 3,930
+- **Last Modified**: 2025-11-19T02:13:23.711576
+- **Extension**: `.py`
+
+## Original Source
+
+```python
+#
+#  Copyright 2024 The InfiniFlow Authors. All Rights Reserved.
+#
+#  Licensed under the Apache License, Version 2.0 (the "License");
+#  you may not use this file except in compliance with the License.
+#  You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+#  Unless required by applicable law or agreed to in writing, software
+#  distributed under the License is distributed on an "AS IS" BASIS,
+#  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+#  See the License for the specific language governing permissions and
+#  limitations under the License.
+#
+import logging
+import os
+import time
+from abc import ABC
+import requests
+from agent.tools.base import ToolParamBase, ToolMeta, ToolBase
+from common.connection_utils import timeout
+
+
+class GitHubParam(ToolParamBase):
+    """
+    Define the GitHub component parameters.
+    """
+
+    def __init__(self):
+        self.meta:ToolMeta = {
+            "name": "github_search",
+            "description": """GitHub repository search is a feature that enables users to find specific repositories on the GitHub platform. This search functionality allows users to locate projects, codebases, and other content hosted on GitHub based on various criteria.""",
+            "parameters": {
+                "query": {
+                    "type": "string",
+                    "description": "The search keywords to execute with GitHub. The keywords should be the most important words/terms(includes synonyms) from the original request.",
+                    "default": "{sys.query}",
+                    "required": True
+                }
+            }
+        }
+        super().__init__()
+        self.top_n = 10
+
+    def check(self):
+        self.check_positive_integer(self.top_n, "Top N")
+
+    def get_input_form(self) -> dict[str, dict]:
+        return {
+            "query": {
+                "name": "Query",
+                "type": "line"
+            }
+        }
+
+class GitHub(ToolBase, ABC):
+    component_name = "GitHub"
+
+    @timeout(int(os.environ.get("COMPONENT_EXEC_TIMEOUT", 12)))
+    def _invoke(self, **kwargs):
+        if self.check_if_canceled("GitHub processing"):
+            return
+
+        if not kwargs.get("query"):
+            self.set_output("formalized_content", "")
+            return ""
+
+        last_e = ""
+        for _ in range(self._param.max_retries+1):
+            if self.check_if_canceled("GitHub processing"):
+                return
+
+            try:
+                url = 'https://api.github.com/search/repositories?q=' + kwargs["query"] + '&sort=stars&order=desc&per_page=' + str(
+                    self._param.top_n)
+                headers = {"Content-Type": "application/vnd.github+json", "X-GitHub-Api-Version": '2022-11-28'}
+                response = requests.get(url=url, headers=headers).json()
+
+                if self.check_if_canceled("GitHub processing"):
+                    return
+
+                self._retrieve_chunks(response['items'],
+                                      get_title=lambda r: r["name"],
+                                      get_url=lambda r: r["html_url"],
+                                      get_content=lambda r: str(r["description"]) + '\n stars:' + str(r['watchers']))
+                self.set_output("json", response['items'])
+                return self.output("formalized_content")
+            except Exception as e:
+                if self.check_if_canceled("GitHub processing"):
+                    return
+
+                last_e = e
+                logging.exception(f"GitHub error: {e}")
+                time.sleep(self._param.delay_after_error)
+
+        if last_e:
+            self.set_output("_ERROR", str(last_e))
+            return f"GitHub error: {last_e}"
+
+        assert False, self.output()
+
+    def thoughts(self) -> str:
+        return "Scanning GitHub repos related to `{}`.".format(self.get_input().get("query", "-_-!"))
+
+```
+
+## High-Level Overview
+
+This is a Python Source Code located at `agent/tools/github.py`.
+
+Contains 2 class(es) and 5 function(s)/method(s).
+
+## Structure Analysis
+
+**Classes** (2): GitHubParam, GitHub
+**Top-level Functions** (5): __init__, check, get_input_form, _invoke, thoughts
+
+## Detailed Component Breakdown
+
+### Class: `GitHubParam`
+
+Methods (3): __init__, check, get_input_form
+
+### Class: `GitHub`
+
+Methods (2): _invoke, thoughts
+
+
+## Dependencies & Imports
+
+- `abc`
+- `agent.tools.base`
+- `common.connection_utils`
+- `logging`
+- `os`
+- `requests`
+- `time`
+
+## Usage Examples
+
+Usage examples would be extracted from:
+- Inline code comments
+- Test files
+- Example sections in documentation
+- README references
+
+For specific usage, refer to test files and integration points.
+
+## Performance & Security Considerations
+
+No specific performance or security concerns detected in automated analysis.
+
+## Related Files
+
+- Potential test files: `agent/tools/github_test.py`, `agent/tools/github.test.py`
+
+## Testing
+
+Test coverage information would be extracted from test files and coverage reports.
+
+## Keywords Extracted
+
+18 keywords identified. See [github.py_kw.md](./github.py_kw.md) for full keyword index.
+
+---
+
+*Documentation generated on 2025-11-19T02:17:07.379882*
+*Commit: 1cb6b7f5dd5ce4380d40967d4683eb35a27fb7bd*

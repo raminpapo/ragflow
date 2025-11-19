@@ -1,0 +1,226 @@
+# File Documentation: index.tsx
+
+## File Metadata
+- **Path**: `web/src/pages/add-knowledge/components/knowledge-file/parsing-status-cell/index.tsx`
+- **Type**: TypeScript React Component
+- **Size**: 4,031 bytes (3.94 KB)
+- **Lines**: 144
+- **Words**: 342
+- **Characters**: 4,031
+- **Last Modified**: 2025-11-19T02:13:24.531585
+- **Extension**: `.tsx`
+
+## Original Source
+
+```tsx
+import { ReactComponent as CancelIcon } from '@/assets/svg/cancel.svg';
+import { ReactComponent as RefreshIcon } from '@/assets/svg/refresh.svg';
+import { ReactComponent as RunIcon } from '@/assets/svg/run.svg';
+import { useTranslate } from '@/hooks/common-hooks';
+import { IDocumentInfo } from '@/interfaces/database/document';
+import {
+  Badge,
+  DescriptionsProps,
+  Flex,
+  Popconfirm,
+  Popover,
+  Space,
+  Tag,
+} from 'antd';
+import classNames from 'classnames';
+import { useTranslation } from 'react-i18next';
+import reactStringReplace from 'react-string-replace';
+import { DocumentType, RunningStatus, RunningStatusMap } from '../constant';
+import { useHandleRunDocumentByIds } from '../hooks';
+import { isParserRunning } from '../utils';
+import styles from './index.less';
+
+const iconMap = {
+  [RunningStatus.UNSTART]: RunIcon,
+  [RunningStatus.RUNNING]: CancelIcon,
+  [RunningStatus.CANCEL]: RefreshIcon,
+  [RunningStatus.DONE]: RefreshIcon,
+  [RunningStatus.FAIL]: RefreshIcon,
+};
+
+interface IProps {
+  record: IDocumentInfo;
+}
+
+const PopoverContent = ({ record }: IProps) => {
+  const { t } = useTranslate('knowledgeDetails');
+
+  const replaceText = (text: string) => {
+    // Remove duplicate \n
+    const nextText = text.replace(/(\n)\1+/g, '$1');
+
+    const replacedText = reactStringReplace(
+      nextText,
+      /(\[ERROR\].+\s)/g,
+      (match, i) => {
+        return (
+          <span key={i} className={styles.popoverContentErrorLabel}>
+            {match}
+          </span>
+        );
+      },
+    );
+
+    return replacedText;
+  };
+
+  const items: DescriptionsProps['items'] = [
+    {
+      key: 'process_begin_at',
+      label: t('processBeginAt'),
+      children: record.process_begin_at,
+    },
+    {
+      key: 'process_duration',
+      label: t('processDuration'),
+      children: `${record.process_duration.toFixed(2)} s`,
+    },
+    {
+      key: 'progress_msg',
+      label: t('progressMsg'),
+      children: replaceText(record.progress_msg.trim()),
+    },
+  ];
+
+  return (
+    <Flex vertical className={styles.popoverContent}>
+      {items.map((x, idx) => {
+        return (
+          <div key={x.key} className={idx < 2 ? styles.popoverContentItem : ''}>
+            <b>{x.label}:</b>
+            <div className={styles.popoverContentText}>{x.children}</div>
+          </div>
+        );
+      })}
+    </Flex>
+  );
+};
+
+export const ParsingStatusCell = ({ record }: IProps) => {
+  const text = record.run;
+  const runningStatus = RunningStatusMap[text];
+  const { t } = useTranslation();
+  const { handleRunDocumentByIds } = useHandleRunDocumentByIds(record.id);
+
+  const isRunning = isParserRunning(text);
+
+  const OperationIcon = iconMap[text];
+
+  const label = t(`knowledgeDetails.runningStatus${text}`);
+
+  const handleOperationIconClick =
+    (shouldDelete: boolean = false) =>
+    () => {
+      handleRunDocumentByIds(record.id, isRunning, shouldDelete);
+    };
+
+  return record.type === DocumentType.Virtual ? null : (
+    <Flex justify={'space-between'} align="center">
+      <Popover content={<PopoverContent record={record}></PopoverContent>}>
+        <Tag color={runningStatus.color}>
+          {isRunning ? (
+            <Space>
+              <Badge color={runningStatus.color} />
+              {label}
+              <span>{(record.progress * 100).toFixed(2)}%</span>
+            </Space>
+          ) : (
+            label
+          )}
+        </Tag>
+      </Popover>
+      <Popconfirm
+        title={t(`knowledgeDetails.redo`, { chunkNum: record.chunk_num })}
+        onConfirm={handleOperationIconClick(true)}
+        onCancel={handleOperationIconClick(false)}
+        disabled={record.chunk_num === 0}
+        okText={t('common.yes')}
+        cancelText={t('common.no')}
+      >
+        <div
+          className={classNames(styles.operationIcon)}
+          onClick={
+            record.chunk_num === 0 ? handleOperationIconClick(false) : () => {}
+          }
+        >
+          <OperationIcon />
+        </div>
+      </Popconfirm>
+    </Flex>
+  );
+};
+
+export default ParsingStatusCell;
+
+```
+
+## High-Level Overview
+
+This is a TypeScript React Component located at `web/src/pages/add-knowledge/components/knowledge-file/parsing-status-cell/index.tsx`.
+
+Contains 0 class(es) and approximately 4 function(s).
+
+## Structure Analysis
+
+**Exports** (2): ParsingStatusCell, ParsingStatusCell
+**Imports** (12): @/assets/svg/cancel.svg, @/assets/svg/refresh.svg, @/assets/svg/run.svg, @/hooks/common-hooks, @/interfaces/database/document, classnames, react-i18next, react-string-replace, ../constant, ../hooks, ../utils, ./index.less
+
+## Detailed Component Breakdown
+
+### Component/Function: `PopoverContent`
+
+### Component/Function: `ParsingStatusCell`
+
+### Component/Function: `OperationIcon`
+
+
+## Dependencies & Imports
+
+- `../constant`
+- `../hooks`
+- `../utils`
+- `./index.less`
+- `@/assets/svg/cancel.svg`
+- `@/assets/svg/refresh.svg`
+- `@/assets/svg/run.svg`
+- `@/hooks/common-hooks`
+- `@/interfaces/database/document`
+- `classnames`
+- `react-i18next`
+- `react-string-replace`
+
+## Usage Examples
+
+Usage examples would be extracted from:
+- Inline code comments
+- Test files
+- Example sections in documentation
+- README references
+
+For specific usage, refer to test files and integration points.
+
+## Performance & Security Considerations
+
+No specific performance or security concerns detected in automated analysis.
+
+## Related Files
+
+- Potential test files: `web/src/pages/add-knowledge/components/knowledge-file/parsing-status-cell/index.tsx`, `web/src/pages/add-knowledge/components/knowledge-file/parsing-status-cell/index.tsx`
+
+## Testing
+
+Test coverage information would be extracted from test files and coverage reports.
+
+## Keywords Extracted
+
+20 keywords identified. See [index.tsx_kw.md](./index.tsx_kw.md) for full keyword index.
+
+---
+
+*Documentation generated on 2025-11-19T02:17:12.344246*
+*Commit: 1cb6b7f5dd5ce4380d40967d4683eb35a27fb7bd*

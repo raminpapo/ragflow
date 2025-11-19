@@ -1,0 +1,35 @@
+# Keyword Index: utils.ts
+
+**File**: `web/src/pages/dataflow-result/utils.ts`
+**Total Keywords**: 4
+
+## Keyword List
+
+### FormListItem
+
+- **Type**: identifier
+- **Description**: Identifier: FormListItem
+- **Source File**: [web/src/pages/dataflow-result/utils.ts](../../web/src/pages/dataflow-result/utils.ts)
+- **Documentation**: [utils.ts_docs.md](./utils.ts_docs.md)
+
+### transformTagFeaturesArrayToObject
+
+- **Type**: function
+- **Description**: JavaScript/TypeScript function transformTagFeaturesArrayToObject
+- **Source File**: [web/src/pages/dataflow-result/utils.ts](../../web/src/pages/dataflow-result/utils.ts)
+- **Documentation**: [utils.ts_docs.md](./utils.ts_docs.md)
+
+### transformTagFeaturesObjectToArray
+
+- **Type**: function
+- **Description**: JavaScript/TypeScript function transformTagFeaturesObjectToArray
+- **Source File**: [web/src/pages/dataflow-result/utils.ts](../../web/src/pages/dataflow-result/utils.ts)
+- **Documentation**: [utils.ts_docs.md](./utils.ts_docs.md)
+
+### type
+
+- **Type**: export
+- **Description**: Exported symbol: type
+- **Source File**: [web/src/pages/dataflow-result/utils.ts](../../web/src/pages/dataflow-result/utils.ts)
+- **Documentation**: [utils.ts_docs.md](./utils.ts_docs.md)
+

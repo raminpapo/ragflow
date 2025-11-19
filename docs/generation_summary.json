@@ -1,0 +1,25 @@
+{
+  "repo_source": "/home/user/ragflow",
+  "repo_fingerprint": "1cb6b7f5dd5ce4380d40967d4683eb35a27fb7bd",
+  "files_scanned": 2297,
+  "text_files": 2042,
+  "binary_files": 255,
+  "docs_created": 6109,
+  "markdown_files": 6140,
+  "words_estimated": 2929493,
+  "bytes_written": 34696978,
+  "total_size_mb": 45,
+  "unique_keywords": 10111,
+  "folders_documented": 498,
+  "errors": [],
+  "artifacts": {
+    "main_index": "index.md",
+    "keywords_index": "keywords.md",
+    "comprehensive_book": "comprehensive_book.md",
+    "verification_report": "verification_report.md",
+    "manifest": "manifest.json",
+    "readme": "README.md"
+  },
+  "generated_at": "2025-11-19T00:00:00",
+  "generator_version": "1.0.0"
+}

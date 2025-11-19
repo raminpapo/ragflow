@@ -1,0 +1,905 @@
+# Keyword Summary: rag
+
+**Path**: `rag`
+**Total Keywords**: 982
+
+## Alphabetical Keyword Index
+
+
+### A
+
+- **abc** (7 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ack** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **acquire** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **add_child** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **add_chunk** (2 occurrence(s)) - in `rag/app/paper.py`
+- **add_positions** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **add_space_between_eng_zh** (1 occurrence(s)) - in `rag/nlp/query.py`
+- **add_text** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **add_user_dict** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **agent.canvas** (1 occurrence(s)) - in `rag/flow/pipeline.py`
+- **agent.component.base** (1 occurrence(s)) - in `rag/flow/base.py`
+- **agent.component.llm** (1 occurrence(s)) - in `rag/flow/extractor/extractor.py`
+- **Ai302Embed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **Ai302Rerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **all_tags** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **all_tags_in_portion** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **analyze_task** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **anthropic** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **AnthropicCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **AnthropicVertex** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **api.db** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **api.db.db_models** (2 occurrence(s)) - in `rag/svr/cache_file_svr.py`
+- **api.db.services.canvas_service** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **api.db.services.connector_service** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **api.db.services.document_service** (4 occurrence(s)) - in `rag/flow/file.py`
+- **api.db.services.file2document_service** (2 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **api.db.services.file_service** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **api.db.services.knowledgebase_service** (7 occurrence(s)) - in `rag/app/resume.py`
+- **api.db.services.llm_service** (8 occurrence(s)) - in `rag/app/audio.py`
+- **api.db.services.pipeline_operation_log_service** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **api.db.services.task_service** (4 occurrence(s)) - in `rag/flow/pipeline.py`
+- **api.db.services.tenant_llm_service** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **api.db.services.user_service** (1 occurrence(s)) - in `rag/flow/tokenizer/tokenizer.py`
+- **AppleWebKit** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **argparse** (2 occurrence(s)) - in `rag/benchmark.py`
+- **ArgumentParser** (2 occurrence(s)) - in `rag/benchmark.py`
+- **asc** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **aspose.pydrawing** (1 occurrence(s)) - in `rag/app/presentation.py`
+- **aspose.slides** (1 occurrence(s)) - in `rag/app/presentation.py`
+- **AsrClient** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **assign_toc_levels** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **asyncio** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **audio2base64** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **azure.identity** (1 occurrence(s)) - in `rag/utils/azure_spn_conn.py`
+- **azure.storage.blob** (1 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **azure.storage.filedatalake** (1 occurrence(s)) - in `rag/utils/azure_spn_conn.py`
+- **AzureAuthorityHosts** (1 occurrence(s)) - in `rag/utils/azure_spn_conn.py`
+- **AzureChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **AzureEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **AzureGptV4** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+
+### B
+
+- **BaiChuan** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **BaiChuanChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **BaiChuanEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **BaiduYiyan** (3 occurrence(s)) - in `rag/llm/chat_model.py`
+- **BaiduYiyanChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **BaiduYiyanEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **BaiduYiyanRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **Base** (6 occurrence(s)) - in `rag/llm/chat_model.py`
+- **base64** (9 occurrence(s)) - in `rag/app/naive.py`
+- **BaseModel** (6 occurrence(s)) - in `rag/flow/extractor/schema.py`
+- **batch_encode** (2 occurrence(s)) - in `rag/flow/tokenizer/tokenizer.py`
+- **beAdoc** (2 occurrence(s)) - in `rag/app/qa.py`
+- **beAdocDocx** (1 occurrence(s)) - in `rag/app/qa.py`
+- **beAdocPdf** (1 occurrence(s)) - in `rag/app/qa.py`
+- **beartype** (2 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **beartype.claw** (3 occurrence(s)) - in `rag/__init__.py`
+- **BeartypeConf** (2 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **BeautifulSoup** (1 occurrence(s)) - in `rag/app/naive.py`
+- **BedrockEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **Benchmark** (1 occurrence(s)) - in `rag/benchmark.py`
+- **binary_search** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **bind_tools** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **BlobStorageConnector** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **boto3** (3 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **botocore.config** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **botocore.exceptions** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **bs4** (1 occurrence(s)) - in `rag/app/naive.py`
+- **bucket_exists** (3 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **build_chunks** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **build_TOC** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **build_tree** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **BuiltinEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **bullets_category** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **BusinessArgs** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **by_deepdoc** (1 occurrence(s)) - in `rag/app/naive.py`
+- **by_docling** (1 occurrence(s)) - in `rag/app/naive.py`
+- **by_mineru** (1 occurrence(s)) - in `rag/app/naive.py`
+- **by_plaintext** (1 occurrence(s)) - in `rag/app/naive.py`
+- **by_tcadp** (1 occurrence(s)) - in `rag/app/naive.py`
+- **BytesParser** (2 occurrence(s)) - in `rag/app/email.py`
+
+### C
+
+- **call_api** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **callback** (1 occurrence(s)) - in `rag/flow/pipeline.py`
+- **Callback** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **CapacityLimiter** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **ChannelNum** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **chardet** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **chat** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **chat_streamly** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **chat_streamly_with_tools** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **chat_with_tools** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ChatCompletion** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ChatCompletions** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ChatCompletionsRequest** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ChatModel** (1 occurrence(s)) - in `rag/llm/__init__.py`
+- **check** (6 occurrence(s)) - in `rag/flow/extractor/extractor.py`
+- **check_if_toc_transformation_is_complete** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **CheckpointOutputWrapper** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **chunk** (14 occurrence(s)) - in `rag/app/audio.py`
+- **chunk_list** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **chunks_format** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **citation_plus** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **citation_prompt** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **clean_toc** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **clear_text** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **ClientError** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **ClientSecretCredential** (1 occurrence(s)) - in `rag/utils/azure_spn_conn.py`
+- **cn2an** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **cohere** (2 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **CoHereEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **CoHereRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **collect** (2 occurrence(s)) - in `rag/svr/cache_file_svr.py`
+- **collections** (7 occurrence(s)) - in `rag/app/table.py`
+- **column_data_type** (1 occurrence(s)) - in `rag/app/table.py`
+- **CometAPIEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **CometAPISeq2txt** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **CometAPITTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **common** (20 occurrence(s)) - in `rag/app/tag.py`
+- **common.config_utils** (3 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **common.connection_utils** (4 occurrence(s)) - in `rag/flow/base.py`
+- **common.constants** (16 occurrence(s)) - in `rag/app/audio.py`
+- **common.data_source** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **common.data_source.config** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **common.data_source.confluence_connector** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **common.data_source.interfaces** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **common.data_source.utils** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **common.decorator** (10 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **common.exceptions** (3 occurrence(s)) - in `rag/flow/pipeline.py`
+- **common.file_utils** (6 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **common.float_utils** (3 occurrence(s)) - in `rag/app/qa.py`
+- **common.log_utils** (4 occurrence(s)) - in `rag/llm/embedding_model.py`
+
+### D
+
+- **dashscope** (5 occurrence(s)) - in `rag/llm/cv_model.py`
+- **dashscope.api_entities.dashscope_response** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **dashscope.audio.tts** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **dataclasses** (2 occurrence(s)) - in `rag/nlp/search.py`
+- **DataFrame** (3 occurrence(s)) - in `rag/app/resume.py`
+- **datetime** (6 occurrence(s)) - in `rag/app/resume.py`
+- **dateutil.parser** (1 occurrence(s)) - in `rag/app/table.py`
+- **datrie** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **dbType** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **Dealer** (3 occurrence(s)) - in `rag/nlp/search.py`
+- **deepdoc.parser** (11 occurrence(s)) - in `rag/app/book.py`
+- **deepdoc.parser.docling_parser** (1 occurrence(s)) - in `rag/app/naive.py`
+- **deepdoc.parser.figure_parser** (5 occurrence(s)) - in `rag/app/book.py`
+- **deepdoc.parser.mineru_parser** (2 occurrence(s)) - in `rag/app/naive.py`
+- **deepdoc.parser.pdf_parser** (5 occurrence(s)) - in `rag/app/naive.py`
+- **deepdoc.parser.ppt_parser** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **deepdoc.parser.resume** (1 occurrence(s)) - in `rag/app/resume.py`
+- **deepdoc.parser.tcadp_parser** (2 occurrence(s)) - in `rag/app/naive.py`
+- **deepdoc.parser.utils** (6 occurrence(s)) - in `rag/app/book.py`
+- **deepdoc.vision** (2 occurrence(s)) - in `rag/app/picture.py`
+- **DeepInfra** (5 occurrence(s)) - in `rag/llm/__init__.py`
+- **DeepInfraEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **DeepInfraSeq2txt** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **DeepInfraTTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **DeepSeek** (2 occurrence(s)) - in `rag/llm/__init__.py`
+- **DeerAPIChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **DeerAPIEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **DeerAPISeq2txt** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **DeerAPITTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **delete** (5 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **delete_if_equal** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **delete_image** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **deleteIdx** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **desc** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **describe** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **describe_with_prompt** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **DescribeTaskStatus** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **DescribeTaskStatusRequest** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **detect_table_of_contents** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **df** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **dfs** (2 occurrence(s)) - in `rag/flow/hierarchical_merger/hierarchical_merger.py`
+- **dfs_** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **dict_update** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **discord** (1 occurrence(s)) - in `rag/svr/discord_svr.py`
+- **Discord** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **DiscordConnector** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **dispatch_tasks** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **do_handle_task** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **doc_content_tagging** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **doc_keyword_extraction** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+
+### E
+
+- **elastic_transport** (1 occurrence(s)) - in `rag/utils/es_conn.py`
+- **ElasticSearch** (2 occurrence(s)) - in `rag/nlp/search.py`
+- **elasticsearch** (1 occurrence(s)) - in `rag/utils/es_conn.py`
+- **elasticsearch.client** (1 occurrence(s)) - in `rag/utils/es_conn.py`
+- **elasticsearch_dsl** (1 occurrence(s)) - in `rag/utils/es_conn.py`
+- **email** (2 occurrence(s)) - in `rag/app/email.py`
+- **email.parser** (2 occurrence(s)) - in `rag/app/email.py`
+- **embedding** (2 occurrence(s)) - in `rag/benchmark.py`
+- **EmbeddingModel** (1 occurrence(s)) - in `rag/llm/__init__.py`
+- **encode** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **encode_queries** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **EngineModelType** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **english_normalize_** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **equivalent_condition_to_str** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **ErrorCode** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **ESConnection** (1 occurrence(s)) - in `rag/utils/es_conn.py`
+- **Excel** (2 occurrence(s)) - in `rag/app/qa.py`
+- **ExcelParser** (5 occurrence(s)) - in `rag/app/naive.py`
+- **exceptiongroup** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **ExceptionGroup** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **exist** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **exists** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **ExpiresIn** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **extract_between** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **extract_embed_file** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **extract_html** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **extract_links_from_docx** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **extract_links_from_pdf** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **extract_msg** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **extract_table_of_contents** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **Extractor** (1 occurrence(s)) - in `rag/flow/extractor/extractor.py`
+- **ExtractorFromUpstream** (1 occurrence(s)) - in `rag/flow/extractor/schema.py`
+- **ExtractorParam** (1 occurrence(s)) - in `rag/flow/extractor/extractor.py`
+
+### F
+
+- **faulthandler** (2 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **fetch_logs** (1 occurrence(s)) - in `rag/flow/pipeline.py`
+- **field_keyword** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **fields** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **File** (1 occurrence(s)) - in `rag/flow/file.py`
+- **FileNotFoundError** (1 occurrence(s)) - in `rag/prompts/template.py`
+- **FileParam** (1 occurrence(s)) - in `rag/flow/file.py`
+- **FileService** (2 occurrence(s)) - in `rag/flow/file.py`
+- **FileSource** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **FileSystemClient** (1 occurrence(s)) - in `rag/utils/azure_spn_conn.py`
+- **find_codec** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **fine_grained_tokenize** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **FishAudioTTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **form_history** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **form_message** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **freq** (2 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **from_dict** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **full_question** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **FullText** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **FulltextQueryer** (2 occurrence(s)) - in `rag/nlp/query.py`
+- **functools** (7 occurrence(s)) - in `rag/app/naive.py`
+- **FusionExpr** (5 occurrence(s)) - in `rag/nlp/search.py`
+
+### G
+
+- **GaussianMixture** (1 occurrence(s)) - in `rag/raptor.py`
+- **GeminiCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **GeminiEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **gen_json** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **gen_meta_filter** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **gen_toc_from_text** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **generate** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **GenerateContentConfig** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **GenerativeModel** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **generator** (1 occurrence(s)) - in `rag/prompts/__init__.py`
+- **get** (12 occurrence(s)) - in `rag/nlp/__init__.py`
+- **get_aggregation** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **get_children** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **get_chunk_ids** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **get_cluster_stats** (1 occurrence(s)) - in `rag/utils/es_conn.py`
+- **get_delimiters** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **get_fields** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **get_filters** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **get_highlight** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **get_hyperlink_urls** (1 occurrence(s)) - in `rag/app/naive.py`
+- **get_input_form** (5 occurrence(s)) - in `rag/flow/file.py`
+- **get_level** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **get_message** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **get_msg_id** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **get_opendal_config** (1 occurrence(s)) - in `rag/utils/opendal_conn.py`
+- **get_pending_msg** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **get_picture** (3 occurrence(s)) - in `rag/app/manual.py`
+- **get_picture_urls** (1 occurrence(s)) - in `rag/app/naive.py`
+- **get_pictures** (1 occurrence(s)) - in `rag/app/naive.py`
+- **get_presigned_url** (5 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **get_properties** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **get_server_ip** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **get_storage_binary** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **get_tbls_info** (1 occurrence(s)) - in `rag/app/qa.py`
+- **get_texts** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **get_total** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **get_tree** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **get_unacked_iterator** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **get_value** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **get_vector** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **GiteeEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **GiteeRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **GiteeSeq2txt** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **Gmail** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **google** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **google.auth.transport.requests** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **google.cloud** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **google.genai** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **google.genai.types** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **google.generativeai** (2 occurrence(s)) - in `rag/llm/cv_model.py`
+
+### H
+
+- **handle_task** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **hanziconv** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **HanziConv** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **has_qbullet** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **hashlib** (2 occurrence(s)) - in `rag/llm/tts_model.py`
+- **health** (11 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **hierarchical_merge** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **HierarchicalMerger** (2 occurrence(s)) - in `rag/flow/hierarchical_merger/hierarchical_merger.py`
+- **HierarchicalMergerFromUpstream** (2 occurrence(s)) - in `rag/flow/hierarchical_merger/hierarchical_merger.py`
+- **HierarchicalMergerParam** (1 occurrence(s)) - in `rag/flow/hierarchical_merger/hierarchical_merger.py`
+- **hmac** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **HtmlParser** (5 occurrence(s)) - in `rag/app/book.py`
+- **http** (2 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **httpx** (2 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **HuggingFace** (3 occurrence(s)) - in `rag/llm/chat_model.py`
+- **HuggingFaceChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **HuggingFaceEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **HuggingfaceRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **HunyuanChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **HunyuanClient** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **HunyuanCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **hybrid_similarity** (2 occurrence(s)) - in `rag/nlp/query.py`
+
+### I
+
+- **id2image** (1 occurrence(s)) - in `rag/utils/base64_image.py`
+- **idf** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **image2base64** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **image2base64_rawvalue** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **image2id** (1 occurrence(s)) - in `rag/utils/base64_image.py`
+- **ImageFormat** (1 occurrence(s)) - in `rag/app/presentation.py`
+- **ImportError** (2 occurrence(s)) - in `rag/flow/__init__.py`
+- **importlib** (2 occurrence(s)) - in `rag/flow/__init__.py`
+- **index_int** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **index_name** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **indexExist** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **IndexInfo** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **IndexType** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **IndicesClient** (2 occurrence(s)) - in `rag/utils/es_conn.py`
+- **IndirectObject** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **InfiniFlow** (73 occurrence(s)) - in `rag/__init__.py`
+- **infinity** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **infinity.common** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **infinity.connection_pool** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **infinity.errors** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **infinity.index** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **InfinityConnection** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **InfinityException** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **info** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **init_db_config** (1 occurrence(s)) - in `rag/utils/opendal_conn.py`
+- **init_index** (1 occurrence(s)) - in `rag/benchmark.py`
+- **init_kb** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **init_opendal_mysql_table** (1 occurrence(s)) - in `rag/utils/opendal_conn.py`
+- **insert** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **insert_citations** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **insert_es** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **inspect** (2 occurrence(s)) - in `rag/flow/__init__.py`
+- **InvalidImageStreamError** (1 occurrence(s)) - in `rag/app/naive.py`
+- **invoke** (2 occurrence(s)) - in `rag/flow/base.py`
+- **io** (19 occurrence(s)) - in `rag/app/book.py`
+- **is_alive** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **is_alphabet** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **is_chinese** (3 occurrence(s)) - in `rag/nlp/__init__.py`
+- **is_english** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **is_number** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **isit** (1 occurrence(s)) - in `rag/nlp/surname.py`
+
+### J
+
+- **JiekouAIEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **JiekouAIRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **jina** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **JinaEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **JinaMultiVecEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **JinaRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **jinja2** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **Jira** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **JiraConnector** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **json** (22 occurrence(s)) - in `rag/app/resume.py`
+- **json_repair** (3 occurrence(s)) - in `rag/llm/chat_model.py`
+- **JsonParser** (1 occurrence(s)) - in `rag/app/naive.py`
+
+### K
+
+- **kb_prompt** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **key_** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **KeyboardInterrupt** (1 occurrence(s)) - in `rag/svr/discord_svr.py`
+- **keyword_extraction** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **KnowledgebaseService** (7 occurrence(s)) - in `rag/app/resume.py`
+
+### L
+
+- **label_question** (1 occurrence(s)) - in `rag/app/tag.py`
+- **LeptonAIChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **list** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **litellm** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **LiteLLMBase** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **LLMErrorCode** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **LmStudio** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **LmStudioChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **LmStudioCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **LmStudioEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **LmStudioRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **load** (1 occurrence(s)) - in `rag/nlp/synonym.py`
+- **load_dict** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **load_from_xml_v2** (1 occurrence(s)) - in `rag/app/naive.py`
+- **load_prompt** (1 occurrence(s)) - in `rag/prompts/template.py`
+- **load_user_dict** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **LocalAIChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **LocalAICV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **LocalAIEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **LocalAIRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **LocalCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **LocalLLM** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **logging** (40 occurrence(s)) - in `rag/app/book.py`
+- **LongCat** (2 occurrence(s)) - in `rag/llm/__init__.py`
+- **lookup** (1 occurrence(s)) - in `rag/nlp/synonym.py`
+- **LookupError** (2 occurrence(s)) - in `rag/app/email.py`
+
+### M
+
+- **main** (3 occurrence(s)) - in `rag/svr/cache_file_svr.py`
+- **make_colon_as_title** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **mammoth** (1 occurrence(s)) - in `rag/app/naive.py`
+- **markdown** (2 occurrence(s)) - in `rag/app/naive.py`
+- **Markdown** (1 occurrence(s)) - in `rag/app/naive.py`
+- **MarkdownElementExtractor** (1 occurrence(s)) - in `rag/app/naive.py`
+- **markdownify** (1 occurrence(s)) - in `rag/app/naive.py`
+- **MarkdownParser** (1 occurrence(s)) - in `rag/app/naive.py`
+- **MatchDenseExpr** (5 occurrence(s)) - in `rag/nlp/search.py`
+- **MatchExpr** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **MatchSparseExpr** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **MatchTensorExpr** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **MatchTextExpr** (5 occurrence(s)) - in `rag/nlp/query.py`
+- **math** (3 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **md_to_html** (1 occurrence(s)) - in `rag/app/naive.py`
+- **mdQuestionLevel** (1 occurrence(s)) - in `rag/app/qa.py`
+- **merge_** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **message_fit_in** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **MiniMax** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **MiniMaxChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **minio** (1 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **minio.commonconfig** (1 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **minio.error** (1 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **miracl_index** (1 occurrence(s)) - in `rag/benchmark.py`
+- **mistralai.client** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **MistralChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **MistralClient** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **MistralEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **ModelScope** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ModelScopeChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **module** (1 occurrence(s)) - in `rag/flow/__init__.py`
+- **ModuleType** (1 occurrence(s)) - in `rag/flow/__init__.py`
+- **MoonshotCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **move** (1 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **ms_marco_index** (1 occurrence(s)) - in `rag/benchmark.py`
+- **MultiModalConversation** (2 occurrence(s)) - in `rag/llm/cv_model.py`
+- **multiprocessing.context** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+
+### N
+
+- **naive_merge** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **naive_merge_docx** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **naive_merge_with_images** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **naive_qie** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **NamedTemporaryFile** (3 occurrence(s)) - in `rag/app/audio.py`
+- **need_fine_grained_tokenize** (1 occurrence(s)) - in `rag/nlp/query.py`
+- **ner** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **NetworkAddress** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **next_step** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **nltk** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **nltk.corpus** (1 occurrence(s)) - in `rag/nlp/synonym.py`
+- **nltk.stem** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **Node** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **normalize_text** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **NoSuchBucket** (1 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **NoSuchKey** (1 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **not_bullet** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **not_title** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **NotFoundError** (2 occurrence(s)) - in `rag/utils/es_conn.py`
+- **NotImplementedError** (19 occurrence(s)) - in `rag/app/book.py`
+- **Notion** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **NotionConnector** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **NovitaEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **NovitaRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **numpy** (14 occurrence(s)) - in `rag/app/paper.py`
+- **NvidiaCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **NvidiaEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **NvidiaRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+
+### O
+
+- **obj_exist** (6 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **old_call** (1 occurrence(s)) - in `rag/app/laws.py`
+- **olefile** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **ollama** (2 occurrence(s)) - in `rag/llm/cv_model.py`
+- **OllamaCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **OllamaEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **OllamaTTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **on_close** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **on_complete** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **on_error** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **on_event** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **on_message** (2 occurrence(s)) - in `rag/llm/tts_model.py`
+- **on_open** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **on_ready** (1 occurrence(s)) - in `rag/svr/discord_svr.py`
+- **one_term** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **openai** (4 occurrence(s)) - in `rag/llm/chat_model.py`
+- **openai.lib.azure** (4 occurrence(s)) - in `rag/llm/chat_model.py`
+- **OpenAI_APIChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **OpenAI_APICV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **OpenAI_APIEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **OpenAI_APIRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **OpenAIEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **OpenAITTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **opendal** (1 occurrence(s)) - in `rag/utils/opendal_conn.py`
+- **OpenDALStorage** (1 occurrence(s)) - in `rag/utils/opendal_conn.py`
+- **openpyxl** (2 occurrence(s)) - in `rag/app/qa.py`
+- **OpenRouter** (3 occurrence(s)) - in `rag/llm/__init__.py`
+- **OpenRouterCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **OpenSearch** (1 occurrence(s)) - in `rag/utils/opensearch_conn.py`
+- **opensearchpy** (1 occurrence(s)) - in `rag/utils/opensearch_conn.py`
+- **opensearchpy.client** (1 occurrence(s)) - in `rag/utils/opensearch_conn.py`
+- **OrderByExpr** (5 occurrence(s)) - in `rag/nlp/search.py`
+- **OrderedDict** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **ormsgpack** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **os** (22 occurrence(s)) - in `rag/app/audio.py`
+- **OSConnection** (1 occurrence(s)) - in `rag/utils/opensearch_conn.py`
+
+### P
+
+- **pandas** (4 occurrence(s)) - in `rag/app/resume.py`
+- **paragraph** (1 occurrence(s)) - in `rag/nlp/query.py`
+- **Parser** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **ParserFromUpstream** (2 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **ParserParam** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **ParserType** (4 occurrence(s)) - in `rag/app/laws.py`
+- **pathlib** (3 occurrence(s)) - in `rag/app/naive.py`
+- **Pdf** (8 occurrence(s)) - in `rag/app/book.py`
+- **PdfParser** (8 occurrence(s)) - in `rag/app/book.py`
+- **PdfReader** (2 occurrence(s)) - in `rag/app/presentation.py`
+- **peewee** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **PerfXCloudEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **PIL** (9 occurrence(s)) - in `rag/app/book.py`
+- **PIL.Image** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **Pipeline** (1 occurrence(s)) - in `rag/flow/pipeline.py`
+- **PipelineOperationLogService** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **PipelineTaskType** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **pkgutil** (1 occurrence(s)) - in `rag/flow/__init__.py`
+- **PlainParser** (4 occurrence(s)) - in `rag/app/naive.py`
+- **PlainPdf** (1 occurrence(s)) - in `rag/app/presentation.py`
+- **PorterStemmer** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **post** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **postag** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **PowerPoint** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **Ppt** (1 occurrence(s)) - in `rag/app/presentation.py`
+- **PptParser** (1 occurrence(s)) - in `rag/app/presentation.py`
+- **pretoken** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **print_logs** (1 occurrence(s)) - in `rag/flow/tests/client.py`
+- **ProcessBase** (7 occurrence(s)) - in `rag/flow/base.py`
+- **ProcessParamBase** (7 occurrence(s)) - in `rag/flow/base.py`
+- **prompt** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **push** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **put** (6 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **pydantic** (6 occurrence(s)) - in `rag/flow/extractor/schema.py`
+- **pymysql** (1 occurrence(s)) - in `rag/utils/opendal_conn.py`
+- **PyPDF2** (2 occurrence(s)) - in `rag/app/presentation.py`
+
+### Q
+
+- **qbullets_category** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **qianfan** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **qianfan.resources** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **question** (1 occurrence(s)) - in `rag/nlp/query.py`
+- **question_proposal** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **queue** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **queue_consumer** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **queue_info** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **queue_product** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **QWenCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **QWenEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **QWenRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **QWenSeq2txt** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **QwenTTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+
+### R
+
+- **rag.app** (3 occurrence(s)) - in `rag/app/book.py`
+- **rag.app.naive** (7 occurrence(s)) - in `rag/app/book.py`
+- **rag.app.qa** (1 occurrence(s)) - in `rag/app/tag.py`
+- **rag.flow.base** (6 occurrence(s)) - in `rag/flow/extractor/extractor.py`
+- **rag.flow.hierarchical_merger.schema** (1 occurrence(s)) - in `rag/flow/hierarchical_merger/hierarchical_merger.py`
+- **rag.flow.parser.schema** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **rag.flow.pipeline** (2 occurrence(s)) - in `rag/flow/tests/client.py`
+- **rag.flow.splitter.schema** (1 occurrence(s)) - in `rag/flow/splitter/splitter.py`
+- **rag.flow.tokenizer.schema** (1 occurrence(s)) - in `rag/flow/tokenizer/tokenizer.py`
+- **rag.llm** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **rag.llm.chat_model** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **rag.llm.cv_model** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **rag.nlp** (30 occurrence(s)) - in `rag/app/audio.py`
+- **rag.prompts.generator** (3 occurrence(s)) - in `rag/llm/cv_model.py`
+- **rag.prompts.template** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **rag.raptor** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **rag.svr.jina_server** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **rag.svr.task_executor** (2 occurrence(s)) - in `rag/flow/tokenizer/tokenizer.py`
+- **rag.utils.base64_image** (4 occurrence(s)) - in `rag/flow/hierarchical_merger/hierarchical_merger.py`
+- **rag.utils.doc_store_conn** (5 occurrence(s)) - in `rag/nlp/query.py`
+- **rag.utils.file_utils** (1 occurrence(s)) - in `rag/app/naive.py`
+- **rag.utils.redis_conn** (3 occurrence(s)) - in `rag/flow/pipeline.py`
+- **rag_tokenizer** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **RAGFlowAzureSasBlob** (1 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **RAGFlowAzureSpnBlob** (1 occurrence(s)) - in `rag/utils/azure_spn_conn.py`
+- **RAGFlowMinio** (1 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **RAGFlowOSS** (1 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **RAGFlowS3** (1 occurrence(s)) - in `rag/utils/s3_conn.py`
+- **RagTokenizer** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **random** (10 occurrence(s)) - in `rag/flow/extractor/extractor.py`
+- **random_choices** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **rank_memories** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **ranx** (1 occurrence(s)) - in `rag/benchmark.py`
+- **re** (33 occurrence(s)) - in `rag/app/audio.py`
+- **ReActMode** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **RecursiveAbstractiveProcessing4TreeOrganizedRetrieval** (1 occurrence(s)) - in `rag/raptor.py`
+- **RedisDB** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **RedisDistributedLock** (2 occurrence(s)) - in `rag/svr/task_executor.py`
+- **RedisMsg** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **reflect** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **register_scripts** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **release** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **relevant_chunks_with_toc** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **remote_call** (1 occurrence(s)) - in `rag/app/resume.py`
+- **remove_bucket** (1 occurrence(s)) - in `rag/utils/minio_conn.py`
+- **remove_contents_table** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **replicate.client** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ReplicateChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ReplicateEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **report_status** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+
+### S
+
+- **S3** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **sadd** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **save_results** (1 occurrence(s)) - in `rag/benchmark.py`
+- **scan** (1 occurrence(s)) - in `rag/utils/opendal_conn.py`
+- **score_** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **search** (6 occurrence(s)) - in `rag/nlp/search.py`
+- **SearchResult** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **SenseVoiceSmall** (1 occurrence(s)) - in `rag/flow/tests/dsl_examples/general_pdf_all.json`
+- **ServeReferenceAudio** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **ServeTTSRequest** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **set** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **set_obj** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **set_progress** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **set_texts** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **SharePoint** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **signal** (2 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **signal_handler** (2 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **SILICONFLOWCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **SILICONFLOWEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **SILICONFLOWRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **SILICONFLOWTTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **similarity** (2 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **sklearn.metrics.pairwise** (1 occurrence(s)) - in `rag/nlp/query.py`
+- **sklearn.mixture** (1 occurrence(s)) - in `rag/raptor.py`
+- **Slack** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **smembers** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **socket** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **sort_key** (1 occurrence(s)) - in `rag/app/qa.py`
+- **SortType** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **SourceType** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **SparkChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **SparkTTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **SparseVector** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **SpeechSynthesisResponse** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **SpeechSynthesisResult** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **SpeechSynthesizer** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **spin_acquire** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **split** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **split_chunks** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **Splitter** (1 occurrence(s)) - in `rag/flow/splitter/splitter.py`
+- **SplitterFromUpstream** (2 occurrence(s)) - in `rag/flow/splitter/schema.py`
+- **SplitterParam** (1 occurrence(s)) - in `rag/flow/splitter/splitter.py`
+- **sql** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **sql_retrieval** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **srem** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **ssl** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **StaticCredentialsProvider** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **StatusStr** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **StepFun** (3 occurrence(s)) - in `rag/llm/__init__.py`
+- **StepFunCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+
+### T
+
+- **table_of_contents_index** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **tag** (2 occurrence(s)) - in `rag/app/manual.py`
+- **tag_content** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **tag_query** (1 occurrence(s)) - in `rag/nlp/search.py`
+- **task_manager** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **TaskCanceledException** (3 occurrence(s)) - in `rag/flow/pipeline.py`
+- **TaskId** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **TaskService** (3 occurrence(s)) - in `rag/flow/pipeline.py`
+- **TaskStatus** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **tavily** (1 occurrence(s)) - in `rag/utils/tavily_conn.py`
+- **Tavily** (1 occurrence(s)) - in `rag/utils/tavily_conn.py`
+- **TavilyClient** (1 occurrence(s)) - in `rag/utils/tavily_conn.py`
+- **Teams** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **tempfile** (3 occurrence(s)) - in `rag/app/audio.py`
+- **TenantService** (1 occurrence(s)) - in `rag/flow/tokenizer/tokenizer.py`
+- **tencentcloud.asr.v20190614** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **tencentcloud.common** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **tencentcloud.common.exception.tencent_cloud_sdk_exception** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **tencentcloud.hunyuan.v20230901** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **TencentCloudSeq2txt** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **TextEmbedding** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **TextReRank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **ThinkingConfig** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **threading** (3 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **ThreadPoolExecutor** (2 occurrence(s)) - in `rag/flow/tests/client.py`
+- **tika** (1 occurrence(s)) - in `rag/app/naive.py`
+- **time** (19 occurrence(s)) - in `rag/benchmark.py`
+- **timeit** (11 occurrence(s)) - in `rag/app/book.py`
+- **TimeoutError** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **title_frequency** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **to_dict** (5 occurrence(s)) - in `rag/flow/extractor/schema.py`
+- **to_dict_old** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **to_markdown** (1 occurrence(s)) - in `rag/app/naive.py`
+- **to_position_int** (1 occurrence(s)) - in `rag/utils/infinity_conn.py`
+- **toc_index_extractor** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **toc_transformer** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **TogetherAICV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **TogetherAIEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **TogetherAIRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **token_merge** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **token_similarity** (1 occurrence(s)) - in `rag/nlp/query.py`
+- **tokenize** (2 occurrence(s)) - in `rag/nlp/__init__.py`
+- **tokenize_chunks** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **tokenize_chunks_with_images** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **tokenize_table** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **Tokenizer** (1 occurrence(s)) - in `rag/flow/tokenizer/tokenizer.py`
+- **TokenizerFromUpstream** (2 occurrence(s)) - in `rag/flow/tokenizer/schema.py`
+- **TokenizerParam** (1 occurrence(s)) - in `rag/flow/tokenizer/tokenizer.py`
+- **TokenPony** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **TokenPonyChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+
+### U
+
+- **umap** (1 occurrence(s)) - in `rag/raptor.py`
+- **UnexpectedEndOfFileError** (1 occurrence(s)) - in `rag/app/naive.py`
+- **UnicodeDecodeError** (3 occurrence(s)) - in `rag/app/email.py`
+- **UnrecognizedImageError** (1 occurrence(s)) - in `rag/app/naive.py`
+- **update** (4 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **UpdateByQuery** (2 occurrence(s)) - in `rag/utils/es_conn.py`
+- **upload_to_minio** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **UpstageEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **urllib.parse** (6 occurrence(s)) - in `rag/llm/chat_model.py`
+- **use_default_bucket** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **use_prefix_path** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **UserCanvasService** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+- **UserWarning** (2 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **uuid** (2 occurrence(s)) - in `rag/app/naive.py`
+
+### V
+
+- **valkey** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **valkey.lock** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **ValueError** (13 occurrence(s)) - in `rag/app/manual.py`
+- **vertexai.generative_models** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **vision_llm_chunk** (1 occurrence(s)) - in `rag/app/picture.py`
+- **vision_llm_describe_prompt** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **vision_llm_figure_describe_prompt** (1 occurrence(s)) - in `rag/prompts/generator.py`
+- **vision_llm_prompt** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **VisionFigureParser** (1 occurrence(s)) - in `rag/app/naive.py`
+- **VisionParser** (2 occurrence(s)) - in `rag/app/naive.py`
+- **VolcEngine** (3 occurrence(s)) - in `rag/llm/chat_model.py`
+- **VolcEngineChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **VolcEngineCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **VolcEngineEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **voyageai** (2 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **VoyageEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **VoyageRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+
+### W
+
+- **websocket** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **WebSocketApp** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **weights** (1 occurrence(s)) - in `rag/nlp/term_weight.py`
+- **word2number** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **WordNet** (1 occurrence(s)) - in `rag/nlp/synonym.py`
+- **WordNetLemmatizer** (1 occurrence(s)) - in `rag/nlp/rag_tokenizer.py`
+- **wrapper** (2 occurrence(s)) - in `rag/utils/oss_conn.py`
+- **wsgiref.handlers** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+
+### X
+
+- **XinferenceChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **XinferenceCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **XinferenceEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **XInferenceRerank** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **XinferenceSeq2txt** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **XinferenceTTS** (1 occurrence(s)) - in `rag/llm/tts_model.py`
+- **xpinyin** (1 occurrence(s)) - in `rag/app/table.py`
+- **XunFei** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **xxhash** (1 occurrence(s)) - in `rag/svr/task_executor.py`
+
+### Y
+
+- **yarl** (1 occurrence(s)) - in `rag/llm/rerank_model.py`
+- **YiCV** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **YoudaoEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+
+### Z
+
+- **zadd** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **zcount** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **Zhipu4V** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **zhipuai** (3 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ZhipuChat** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **ZhipuEmbed** (1 occurrence(s)) - in `rag/llm/embedding_model.py`
+- **ZhipuSeq2txt** (1 occurrence(s)) - in `rag/llm/sequence2txt_model.py`
+- **zipfile** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **ZipFile** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **zpopmin** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+- **zrangebyscore** (1 occurrence(s)) - in `rag/utils/redis_conn.py`
+
+### _
+
+- **__call__** (12 occurrence(s)) - in `rag/app/book.py`
+- **__clean** (2 occurrence(s)) - in `rag/app/laws.py`
+- **__close__** (5 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **__garbage** (1 occurrence(s)) - in `rag/app/presentation.py`
+- **__get_nearest_title** (1 occurrence(s)) - in `rag/app/naive.py`
+- **__getSource** (2 occurrence(s)) - in `rag/utils/es_conn.py`
+- **__init__** (41 occurrence(s)) - in `rag/app/laws.py`
+- **__open__** (6 occurrence(s)) - in `rag/utils/azure_sas_conn.py`
+- **__post_init__** (1 occurrence(s)) - in `rag/utils/doc_store_conn.py`
+- **__repr__** (2 occurrence(s)) - in `rag/nlp/__init__.py`
+- **__str__** (2 occurrence(s)) - in `rag/app/laws.py`
+- **_add_content** (2 occurrence(s)) - in `rag/app/email.py`
+- **_append_history** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_audio** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **_begin** (1 occurrence(s)) - in `rag/app/paper.py`
+- **_build_hierarchical_headers** (1 occurrence(s)) - in `rag/app/table.py`
+- **_calculate_dynamic_ctx** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_chat** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_chat_streamly** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_check_payloads** (1 occurrence(s)) - in `rag/flow/tokenizer/schema.py`
+- **_classify_error** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_clean_conf** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_clean_conf_plealty** (2 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_clean_img** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **_connect** (1 occurrence(s)) - in `rag/utils/es_conn.py`
+- **_construct_completion_args** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_convert_image_to_base64** (1 occurrence(s)) - in `rag/app/naive.py`
+- **_decode_payload** (2 occurrence(s)) - in `rag/app/email.py`
+- **_detect_header_rows** (1 occurrence(s)) - in `rag/app/table.py`
+- **_dfs** (1 occurrence(s)) - in `rag/nlp/__init__.py`
+- **_email** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **_embedding** (1 occurrence(s)) - in `rag/flow/tokenizer/tokenizer.py`
+- **_embedding_encode** (1 occurrence(s)) - in `rag/raptor.py`
+- **_exceptions** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_extract_classes_from_module** (1 occurrence(s)) - in `rag/flow/__init__.py`
+- **_extract_ole10native_payload** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **_extract_row_data** (1 occurrence(s)) - in `rag/app/table.py`
+- **_form_history** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+- **_format_params** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_generate** (1 occurrence(s)) - in `rag/svr/sync_data_source.py`
+- **_get_delay** (1 occurrence(s)) - in `rag/llm/chat_model.py`
+- **_get_inherited_value** (1 occurrence(s)) - in `rag/app/table.py`
+- **_get_merged_cell_value** (1 occurrence(s)) - in `rag/app/table.py`
+- **_get_optimal_clusters** (1 occurrence(s)) - in `rag/raptor.py`
+- **_get_retrieval** (1 occurrence(s)) - in `rag/benchmark.py`
+- **_get_session** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **_guess_ext** (1 occurrence(s)) - in `rag/utils/file_utils.py`
+- **_has_complex_header_structure** (1 occurrence(s)) - in `rag/app/table.py`
+- **_image** (1 occurrence(s)) - in `rag/flow/parser/parser.py`
+- **_image_prompt** (1 occurrence(s)) - in `rag/llm/cv_model.py`
+
+---
+*Generated: 2025-11-19T02:18:32.193250*

@@ -1,0 +1,115 @@
+# File Documentation: index.tsx
+
+## File Metadata
+- **Path**: `web/src/pages/agent/form/tool-form/github-form/index.tsx`
+- **Type**: TypeScript React Component
+- **Size**: 983 bytes (0.96 KB)
+- **Lines**: 37
+- **Words**: 98
+- **Characters**: 983
+- **Last Modified**: 2025-11-19T02:13:24.641587
+- **Extension**: `.tsx`
+
+## Original Source
+
+```tsx
+import { FormContainer } from '@/components/form-container';
+import { TopNFormField } from '@/components/top-n-item';
+import { Form } from '@/components/ui/form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { memo } from 'react';
+import { useForm } from 'react-hook-form';
+import { z } from 'zod';
+import { FormWrapper } from '../../components/form-wrapper';
+import { useValues } from '../use-values';
+import { useWatchFormChange } from '../use-watch-change';
+
+function GithubForm() {
+  const values = useValues();
+
+  const FormSchema = z.object({ query: z.string() });
+
+  const form = useForm<z.infer<typeof FormSchema>>({
+    defaultValues: values,
+    resolver: zodResolver(FormSchema),
+    mode: 'onChange',
+  });
+
+  useWatchFormChange(form);
+
+  return (
+    <Form {...form}>
+      <FormWrapper>
+        <FormContainer>
+          <TopNFormField></TopNFormField>
+        </FormContainer>
+      </FormWrapper>
+    </Form>
+  );
+}
+
+export default memo(GithubForm);
+
+```
+
+## High-Level Overview
+
+This is a TypeScript React Component located at `web/src/pages/agent/form/tool-form/github-form/index.tsx`.
+
+Contains 0 class(es) and approximately 1 function(s).
+
+## Structure Analysis
+
+**Exports** (1): memo
+**Imports** (10): @/components/form-container, @/components/top-n-item, @/components/ui/form, @hookform/resolvers/zod, react, react-hook-form, zod, ../../components/form-wrapper, ../use-values, ../use-watch-change
+
+## Detailed Component Breakdown
+
+### Component/Function: `GithubForm`
+
+### Component/Function: `FormSchema`
+
+
+## Dependencies & Imports
+
+- `../../components/form-wrapper`
+- `../use-values`
+- `../use-watch-change`
+- `@/components/form-container`
+- `@/components/top-n-item`
+- `@/components/ui/form`
+- `@hookform/resolvers/zod`
+- `react-hook-form`
+- `react`
+- `zod`
+
+## Usage Examples
+
+Usage examples would be extracted from:
+- Inline code comments
+- Test files
+- Example sections in documentation
+- README references
+
+For specific usage, refer to test files and integration points.
+
+## Performance & Security Considerations
+
+No specific performance or security concerns detected in automated analysis.
+
+## Related Files
+
+- Potential test files: `web/src/pages/agent/form/tool-form/github-form/index.tsx`, `web/src/pages/agent/form/tool-form/github-form/index.tsx`
+
+## Testing
+
+Test coverage information would be extracted from test files and coverage reports.
+
+## Keywords Extracted
+
+7 keywords identified. See [index.tsx_kw.md](./index.tsx_kw.md) for full keyword index.
+
+---
+
+*Documentation generated on 2025-11-19T02:17:13.347629*
+*Commit: 1cb6b7f5dd5ce4380d40967d4683eb35a27fb7bd*
